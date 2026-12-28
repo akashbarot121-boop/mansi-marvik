@@ -12,8 +12,8 @@
   <meta property="og:url" content="https://manthan-swart-gamma.vercel.app/" />
   <meta property="og:title" content="Mansi & Marvik Wedding Invitation" />
   <meta property="og:description" content="We joyfully invite you to celebrate the wedding of Mansi & Marvik. Tap to view details." />
-  <meta property="og:image" content="https://manthan-swart-gamma.vercel.app/preview2.jpg" />
-  <meta property="og:image:secure_url" content="https://manthan-swart-gamma.vercel.app/preview2.jpg" />
+  <meta property="og:image" content="https://manthan-swart-gamma.vercel.app/preview.jpg" />
+  <meta property="og:image:secure_url" content="https://manthan-swart-gamma.vercel.app/preview.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -22,7 +22,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Mansi & Marvik Wedding Invitation" />
   <meta name="twitter:description" content="We joyfully invite you to celebrate the wedding of Mansi & Marvik. Tap to view details." />
-  <meta name="twitter:image" content="https://manthan-swart-gamma.vercel.app/preview2.jpg" />
+  <meta name="twitter:image" content="https://manthan-swart-gamma.vercel.app/preview.jpg" />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -31,16 +31,17 @@
 
   <style>
     :root {
-      --bg-plum: #2e1523;
-      --bg-plum-light: #4d2239;
-      --bg-dark: #190a13;
-      --gold: #d4af37;
-      --gold-light: #f6e7b2;
-      --gold-dark: #9f7518;
-      --cream: #faf4e8;
-      --rose-soft: #e7c2cf;
-      --text-muted: #dfd0d8;
-      --card-bg: rgba(44, 19, 33, 0.88);
+      --bg-ivory: #fbf7f2;
+      --bg-cream: #f6efe6;
+      --bg-blush: #f3e4e4;
+      --sage: #6a705c;
+      --gold: #c6a052;
+      --gold-light: #e5cb90;
+      --gold-dark: #8e6c2b;
+      --text-dark: #3a332d;
+      --text-muted: #6c6158;
+      --rose-accent: #c88b91;
+      --card-bg: rgba(255, 252, 248, 0.88);
     }
 
     * {
@@ -53,8 +54,8 @@
     html, body {
       width: 100%;
       min-height: 100%;
-      background-color: var(--bg-dark);
-      color: var(--cream);
+      background-color: var(--bg-ivory);
+      color: var(--text-dark);
       font-family: 'Montserrat', Arial, sans-serif;
       overflow-x: hidden;
       line-height: 1.6;
@@ -67,13 +68,14 @@
 
     body {
       background-image:
-        radial-gradient(circle at 18% 18%, rgba(212, 175, 55, 0.12) 0%, transparent 45%),
-        radial-gradient(circle at 82% 72%, rgba(130, 48, 86, 0.34) 0%, transparent 50%),
-        linear-gradient(180deg, #2c1321 0%, #190a13 50%, #2c1321 100%);
+        radial-gradient(circle at 12% 15%, rgba(232, 200, 200, 0.45) 0%, transparent 45%),
+        radial-gradient(circle at 88% 22%, rgba(198, 160, 82, 0.16) 0%, transparent 42%),
+        radial-gradient(circle at 82% 78%, rgba(226, 208, 198, 0.42) 0%, transparent 50%),
+        linear-gradient(180deg, #fcf9f5 0%, #f7f0e8 50%, #fbf7f2 100%);
     }
 
     /* ===============================
-       ROYAL OPEN-BOOK COVER (JALI PATTERN)
+       ROYAL OPEN-BOOK COVER (LIGHT JALI)
        =============================== */
     #door-overlay {
       position: fixed;
@@ -98,29 +100,27 @@
       position: relative;
       width: 50%;
       height: 100%;
-      background-color: #361628;
+      background-color: #f7f1e8;
       background-image:
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23d4af37' stroke-opacity='0.26' stroke-width='1.1'%3E%3Cpath d='M30 0 L60 30 L30 60 L0 30 Z'/%3E%3Cpath d='M30 10 L50 30 L30 50 L10 30 Z'/%3E%3Ccircle cx='30' cy='30' r='6'/%3E%3Ccircle cx='0' cy='0' r='5'/%3E%3Ccircle cx='60' cy='0' r='5'/%3E%3Ccircle cx='0' cy='60' r='5'/%3E%3Ccircle cx='60' cy='60' r='5'/%3E%3C/g%3E%3C/svg%3E"),
-        radial-gradient(circle at 50% 45%, rgba(120, 50, 82, 0.72) 0%, rgba(38, 15, 28, 0.96) 75%),
-        linear-gradient(180deg, #4b2036 0%, #240f1b 100%);
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23c6a052' stroke-opacity='0.28' stroke-width='1'%3E%3Cpath d='M30 0 L60 30 L30 60 L0 30 Z'/%3E%3Cpath d='M30 10 L50 30 L30 50 L10 30 Z'/%3E%3Ccircle cx='30' cy='30' r='5.5'/%3E%3Ccircle cx='0' cy='0' r='4.5'/%3E%3Ccircle cx='60' cy='0' r='4.5'/%3E%3Ccircle cx='0' cy='60' r='4.5'/%3E%3Ccircle cx='60' cy='60' r='4.5'/%3E%3C/g%3E%3C/svg%3E"),
+        radial-gradient(circle at 50% 45%, rgba(255, 252, 248, 0.78) 0%, rgba(239, 227, 214, 0.92) 78%),
+        linear-gradient(180deg, #faf5ee 0%, #efe4d6 100%);
       background-size: 60px 60px, cover, cover;
       transition: transform 1.6s cubic-bezier(0.645, 0.045, 0.355, 1), box-shadow 1.4s ease;
       transform-style: preserve-3d;
       backface-visibility: hidden;
-      box-shadow: inset 0 0 70px rgba(0, 0, 0, 0.65);
+      box-shadow: inset 0 0 50px rgba(142, 108, 43, 0.14);
       overflow: hidden;
     }
 
     .door-left {
       transform-origin: left center;
       border-right: 2px solid var(--gold);
-      box-shadow: inset -18px 0 38px rgba(0, 0, 0, 0.5), inset 0 0 70px rgba(0, 0, 0, 0.6);
     }
 
     .door-right {
       transform-origin: right center;
       border-left: 2px solid var(--gold);
-      box-shadow: inset 18px 0 38px rgba(0, 0, 0, 0.5), inset 0 0 70px rgba(0, 0, 0, 0.6);
     }
 
     .door-left::before,
@@ -129,7 +129,7 @@
       position: absolute;
       top: 14px;
       bottom: 14px;
-      border: 2px solid rgba(246, 231, 178, 0.58);
+      border: 1.5px solid rgba(198, 160, 82, 0.55);
       pointer-events: none;
     }
 
@@ -145,16 +145,6 @@
       right: 14px;
       border-left: none;
       border-top-right-radius: 170px;
-    }
-
-    .door-panel::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background-image:
-        radial-gradient(circle at 50% 8%, rgba(235, 155, 175, 0.24) 0%, transparent 36%),
-        radial-gradient(circle at 50% 94%, rgba(212, 175, 55, 0.22) 0%, transparent 40%);
-      pointer-events: none;
     }
 
     #door-overlay.open .door-left {
@@ -179,82 +169,141 @@
 
     #door-overlay.open .door-center-wrap {
       opacity: 0;
-      transform: translate(-50%, -50%) scale(0.9);
+      transform: translate(-50%, -50%) scale(0.92);
       pointer-events: none;
     }
 
     .emblem-crest {
-      width: 96px;
-      height: 30px;
+      width: 90px;
+      height: 26px;
       margin: 0 auto -6px;
-      background: linear-gradient(135deg, #f6e7b2 0%, #d4af37 50%, #9f7518 100%);
+      background: linear-gradient(135deg, #efe0bd 0%, #c6a052 55%, #9e7b35 100%);
       border-radius: 60% 60% 0 0;
-      border: 2px solid #f9ecc4;
-      box-shadow: 0 -4px 16px rgba(212, 175, 55, 0.35);
+      border: 1.5px solid #fff8ea;
+      box-shadow: 0 -4px 12px rgba(198, 160, 82, 0.25);
     }
 
     .emblem-crest-bottom {
-      width: 96px;
-      height: 30px;
+      width: 90px;
+      height: 26px;
       margin: -6px auto 18px;
-      background: linear-gradient(135deg, #9f7518 0%, #d4af37 50%, #f6e7b2 100%);
+      background: linear-gradient(135deg, #9e7b35 0%, #c6a052 55%, #efe0bd 100%);
       border-radius: 0 0 60% 60%;
-      border: 2px solid #f9ecc4;
-      box-shadow: 0 6px 16px rgba(212, 175, 55, 0.35);
+      border: 1.5px solid #fff8ea;
+      box-shadow: 0 6px 12px rgba(198, 160, 82, 0.25);
     }
 
     .emblem-plate {
-      background: linear-gradient(135deg, #f9ecc4 0%, #d4af37 45%, #b1841d 100%);
-      border: 3px solid #fff3cd;
+      background: linear-gradient(135deg, #fffdf9 0%, #f6edde 100%);
+      border: 2px solid var(--gold);
       border-radius: 14px;
-      padding: 16px 18px;
-      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65), inset 0 0 0 2px #6b4e12;
+      padding: 18px 18px;
+      box-shadow: 0 14px 32px rgba(110, 84, 42, 0.18), inset 0 0 0 2px rgba(198, 160, 82, 0.28);
       position: relative;
       z-index: 2;
     }
 
     .emblem-title {
       font-family: 'Cinzel', Georgia, serif;
-      font-size: clamp(1.1rem, 4vw, 1.5rem);
+      font-size: clamp(1.1rem, 4vw, 1.48rem);
       font-weight: 700;
       letter-spacing: 2px;
-      color: #2b1320;
+      color: var(--text-dark);
       text-transform: uppercase;
     }
 
     .emblem-title span {
       font-family: 'Alex Brush', cursive;
-      font-size: 1.48em;
+      font-size: 1.45em;
       text-transform: none;
       margin: 0 6px;
       font-weight: 400;
-      color: #4d1b31;
+      color: var(--gold-dark);
     }
 
     .open-invite-btn {
       display: inline-block;
-      padding: 8px 22px;
-      background: linear-gradient(135deg, #f6e7b2 0%, #d4af37 60%, #a87e1b 100%);
-      color: #240f1b;
+      padding: 10px 28px;
+      background: linear-gradient(135deg, #d7b771 0%, #b99142 100%);
+      color: #ffffff;
       font-family: 'Cinzel', Georgia, serif;
-      font-size: 0.72rem;
+      font-size: 0.78rem;
       font-weight: 700;
-      letter-spacing: 1.8px;
+      letter-spacing: 2px;
       text-transform: uppercase;
-      border: 1.2px solid #fff2c6;
+      border: 1.5px solid #fff5de;
       border-radius: 50px;
       cursor: pointer;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5), 0 0 14px rgba(212, 175, 55, 0.4);
+      box-shadow: 0 6px 18px rgba(158, 123, 53, 0.35);
       animation: pulseGlow 2.2s infinite ease-in-out;
     }
 
     @keyframes pulseGlow {
-      0%, 100% { transform: scale(1); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5), 0 0 12px rgba(212, 175, 55, 0.35); }
-      50% { transform: scale(1.05); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.55), 0 0 22px rgba(246, 231, 178, 0.7); }
+      0%, 100% { transform: scale(1); box-shadow: 0 6px 18px rgba(158, 123, 53, 0.35); }
+      50% { transform: scale(1.05); box-shadow: 0 10px 24px rgba(198, 160, 82, 0.52); }
     }
 
     /* ===============================
-       FALLING ROSE PETALS
+       LOGO INTRO SPLASH (SHOWN RIGHT AFTER CLICKING OPEN)
+       =============================== */
+    #logo-splash {
+      position: fixed;
+      inset: 0;
+      z-index: 1900;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 28px;
+      background:
+        radial-gradient(circle at 50% 42%, rgba(255, 253, 250, 0.96) 0%, rgba(247, 238, 228, 0.98) 65%, rgba(241, 226, 220, 1) 100%);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.85s ease, visibility 0.85s ease;
+    }
+
+    #logo-splash.active {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    #logo-splash .splash-logo-wrap {
+      max-width: 340px;
+      width: 78%;
+      transform: scale(0.86) translateY(14px);
+      opacity: 0;
+      transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1), opacity 1.1s ease;
+    }
+
+    #logo-splash.active .splash-logo-wrap {
+      transform: scale(1) translateY(0);
+      opacity: 1;
+    }
+
+    #logo-splash img.splash-logo {
+      width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      mix-blend-mode: multiply;
+      filter: drop-shadow(0 8px 18px rgba(106, 112, 92, 0.14));
+    }
+
+    .splash-hint {
+      margin-top: 24px;
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 0.72rem;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      opacity: 0.85;
+    }
+
+    /* ===============================
+       FALLING SOFT ROSE PETALS
        =============================== */
     #petals-container {
       position: fixed;
@@ -270,18 +319,18 @@
     .petal {
       position: absolute;
       top: -40px;
-      width: 16px;
-      height: 20px;
-      background: radial-gradient(circle at 30% 30%, #f5b7c8 0%, #c94e72 58%, #821d3c 100%);
+      width: 15px;
+      height: 19px;
+      background: radial-gradient(circle at 30% 30%, #f9dee0 0%, #e7b5ba 58%, #d29299 100%);
       border-radius: 80% 0 80% 20%;
-      opacity: 0.72;
+      opacity: 0.65;
       animation: fallPetal linear infinite;
     }
 
     @keyframes fallPetal {
       0% { transform: translate3d(0, -10vh, 0) rotate(0deg); opacity: 0; }
-      12% { opacity: 0.75; }
-      85% { opacity: 0.65; }
+      12% { opacity: 0.7; }
+      85% { opacity: 0.6; }
       100% { transform: translate3d(var(--drift, 80px), 112vh, 0) rotate(380deg); opacity: 0; }
     }
 
@@ -290,17 +339,17 @@
       right: 18px;
       bottom: 18px;
       z-index: 1200;
-      background: linear-gradient(135deg, #f6e7b2 0%, #d4af37 100%);
-      color: #240f1b;
-      border: 1.5px solid #fff3cd;
+      background: linear-gradient(135deg, #fffdf9 0%, #f3e6cf 100%);
+      color: var(--text-dark);
+      border: 1.5px solid var(--gold);
       border-radius: 50px;
-      padding: 9px 15px;
+      padding: 9px 16px;
       font-family: 'Cinzel', Georgia, serif;
       font-size: 0.72rem;
       font-weight: 700;
       letter-spacing: 1px;
       cursor: pointer;
-      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.5);
+      box-shadow: 0 6px 18px rgba(110, 84, 42, 0.18);
     }
 
     .page-frame {
@@ -309,7 +358,7 @@
       right: 10px;
       bottom: 10px;
       left: 10px;
-      border: 1px solid rgba(212, 175, 55, 0.34);
+      border: 1px solid rgba(198, 160, 82, 0.42);
       pointer-events: none;
       z-index: 800;
     }
@@ -321,7 +370,7 @@
       right: 4px;
       bottom: 4px;
       left: 4px;
-      border: 1px solid rgba(212, 175, 55, 0.16);
+      border: 1px solid rgba(198, 160, 82, 0.22);
     }
 
     .container {
@@ -344,20 +393,19 @@
 
     .section-subtitle {
       font-family: 'Cinzel', Georgia, serif;
-      font-size: 0.85rem;
-      letter-spacing: 3.5px;
-      color: var(--gold);
+      font-size: 0.84rem;
+      letter-spacing: 3px;
+      color: var(--gold-dark);
       text-transform: uppercase;
       margin-bottom: 8px;
     }
 
     .section-title {
       font-family: 'Alex Brush', Georgia, cursive;
-      font-size: clamp(2.6rem, 5.5vw, 3.9rem);
-      color: var(--gold-light);
+      font-size: clamp(2.6rem, 5.5vw, 3.8rem);
+      color: var(--text-dark);
       font-weight: 400;
       line-height: 1.2;
-      text-shadow: 0 2px 14px rgba(212, 175, 55, 0.25);
     }
 
     .divider {
@@ -389,17 +437,16 @@
       padding: 50px 18px;
       position: relative;
       z-index: 2;
-      background: radial-gradient(circle at center, rgba(96, 36, 66, 0.56) 0%, rgba(25, 10, 19, 0.94) 76%);
     }
 
     .hero-arch {
       max-width: 720px;
       width: 100%;
-      padding: 58px 28px;
+      padding: 52px 28px 56px;
       border: 2px solid var(--gold);
       border-radius: 330px 330px 24px 24px;
-      background: linear-gradient(180deg, rgba(66, 28, 49, 0.9) 0%, rgba(33, 13, 25, 0.96) 100%);
-      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6), inset 0 0 42px rgba(212, 175, 55, 0.16);
+      background: linear-gradient(180deg, rgba(255, 253, 250, 0.92) 0%, rgba(248, 240, 231, 0.95) 100%);
+      box-shadow: 0 22px 54px rgba(110, 84, 42, 0.14), inset 0 0 36px rgba(198, 160, 82, 0.12);
       position: relative;
     }
 
@@ -407,67 +454,63 @@
       content: '';
       position: absolute;
       top: 10px; right: 10px; bottom: 10px; left: 10px;
-      border: 1px solid rgba(212, 175, 55, 0.45);
+      border: 1px solid rgba(198, 160, 82, 0.45);
       border-radius: 320px 320px 18px 18px;
       pointer-events: none;
     }
 
-    .monogram {
-      width: 82px; height: 82px;
-      margin: 0 auto 20px;
-      border: 1.5px solid var(--gold-light);
-      border-radius: 50%;
-      display: flex; align-items: center; justify-content: center;
-      font-family: 'Cinzel Decorative', Georgia, serif;
-      font-size: 1.2rem; letter-spacing: 2px; color: var(--gold-light);
-      background: rgba(212, 175, 55, 0.12);
-      box-shadow: 0 0 22px rgba(212, 175, 55, 0.28);
+    .hero-logo {
+      width: 150px;
+      max-width: 48%;
+      height: auto;
+      margin: 0 auto 14px;
+      display: block;
+      mix-blend-mode: multiply;
     }
 
     .shubh-label {
       font-family: 'Cinzel', Georgia, serif;
       font-size: 0.9rem; letter-spacing: 4px;
-      text-transform: uppercase; color: var(--rose-soft);
-      margin-bottom: 10px;
+      text-transform: uppercase; color: var(--gold-dark);
+      margin-bottom: 8px;
     }
 
     .couple-names {
       font-family: 'Cinzel Decorative', Georgia, serif;
-      font-size: clamp(2.1rem, 6.2vw, 3.6rem);
+      font-size: clamp(2.1rem, 6.2vw, 3.5rem);
       font-weight: 700; letter-spacing: 3px;
-      color: var(--gold-light); margin: 12px 0; line-height: 1.22;
-      text-shadow: 0 3px 16px rgba(212, 175, 55, 0.42);
+      color: var(--text-dark); margin: 10px 0; line-height: 1.22;
     }
 
     .weds-tag {
       display: block;
       font-family: 'Alex Brush', Georgia, cursive;
-      font-size: clamp(2.4rem, 5vw, 3.4rem);
-      color: var(--rose-soft); margin: 2px 0; font-weight: 400;
-      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+      font-size: clamp(2.4rem, 5vw, 3.3rem);
+      color: var(--rose-accent); margin: 2px 0; font-weight: 400;
     }
 
     .hero-date {
       font-family: 'Cinzel', Georgia, serif;
-      font-size: 1.05rem; letter-spacing: 2.5px; color: var(--cream);
-      margin-top: 22px; padding: 10px 24px; display: inline-block;
-      border-top: 1px solid rgba(212, 175, 55, 0.55);
-      border-bottom: 1px solid rgba(212, 175, 55, 0.55);
+      font-size: 1.05rem; letter-spacing: 2.5px; color: var(--text-dark);
+      margin-top: 20px; padding: 10px 24px; display: inline-block;
+      border-top: 1px solid rgba(198, 160, 82, 0.55);
+      border-bottom: 1px solid rgba(198, 160, 82, 0.55);
     }
 
     .hero-location {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.15rem; color: var(--gold-light);
+      font-size: 1.18rem; color: var(--sage);
       margin-top: 12px; letter-spacing: 2px; text-transform: uppercase;
+      font-weight: 600;
     }
 
     .btn-gold {
-      display: inline-block; margin-top: 28px; padding: 12px 30px;
-      background: linear-gradient(135deg, #f6e7b2 0%, #d4af37 55%, #a87e1b 100%);
-      color: #210d18; font-family: 'Cinzel', Georgia, serif;
-      font-size: 0.85rem; font-weight: 700; letter-spacing: 2px;
+      display: inline-block; margin-top: 26px; padding: 12px 30px;
+      background: linear-gradient(135deg, #d7b771 0%, #b99142 100%);
+      color: #ffffff; font-family: 'Cinzel', Georgia, serif;
+      font-size: 0.82rem; font-weight: 700; letter-spacing: 2px;
       text-transform: uppercase; text-decoration: none; border-radius: 50px;
-      box-shadow: 0 8px 26px rgba(212, 175, 55, 0.35);
+      box-shadow: 0 8px 22px rgba(158, 123, 53, 0.28);
       position: relative; z-index: 2;
     }
 
@@ -479,33 +522,34 @@
 
     .time-box {
       background: var(--card-bg);
-      border: 1px solid rgba(212, 175, 55, 0.44);
+      border: 1px solid rgba(198, 160, 82, 0.44);
       border-radius: 16px; padding: 20px 10px; text-align: center;
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 10px 24px rgba(110, 84, 42, 0.09);
     }
 
     .time-box .num {
       font-family: 'Cinzel', Georgia, serif;
       font-size: clamp(1.8rem, 4vw, 2.5rem);
-      color: var(--gold-light); font-weight: 700; line-height: 1;
+      color: var(--gold-dark); font-weight: 700; line-height: 1;
     }
 
     .time-box .label {
       font-size: 0.72rem; letter-spacing: 2px;
-      text-transform: uppercase; color: var(--rose-soft); margin-top: 8px;
+      text-transform: uppercase; color: var(--sage); margin-top: 8px;
+      font-weight: 500;
     }
 
     /* Couple Card */
     .couple-card {
       background: var(--card-bg);
-      border: 1px solid rgba(212, 175, 55, 0.42);
+      border: 1px solid rgba(198, 160, 82, 0.42);
       border-radius: 22px; padding: 40px 26px; text-align: center;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+      box-shadow: 0 14px 34px rgba(110, 84, 42, 0.09);
     }
 
     .invite-lead {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.25rem; color: var(--text-muted);
+      font-size: 1.28rem; color: var(--text-muted);
       max-width: 640px; margin: 0 auto 30px; font-style: italic;
     }
 
@@ -516,51 +560,51 @@
 
     .person-name {
       font-family: 'Alex Brush', Georgia, cursive;
-      font-size: 2.9rem; color: var(--gold-light);
+      font-size: 2.9rem; color: var(--gold-dark);
       margin-bottom: 4px; line-height: 1.15;
     }
 
-    .parent-line { font-size: 0.92rem; color: var(--cream); }
+    .parent-line { font-size: 0.92rem; color: var(--text-dark); }
 
     .and-symbol {
       font-family: 'Alex Brush', Georgia, cursive;
-      font-size: 2.8rem; color: var(--rose-soft);
+      font-size: 2.8rem; color: var(--rose-accent);
     }
 
     /* Events */
     .events-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 22px;
     }
 
     .event-card {
-      background: linear-gradient(160deg, rgba(66, 28, 49, 0.92) 0%, rgba(33, 13, 25, 0.96) 100%);
-      border: 1px solid rgba(212, 175, 55, 0.44);
+      background: var(--card-bg);
+      border: 1px solid rgba(198, 160, 82, 0.44);
       border-radius: 20px; padding: 30px 22px; text-align: center;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 12px 26px rgba(110, 84, 42, 0.09);
     }
 
     .event-card.featured {
       grid-column: 1 / -1;
-      background: linear-gradient(160deg, rgba(88, 35, 62, 0.94) 0%, rgba(36, 15, 28, 0.98) 100%);
+      background: linear-gradient(160deg, #fffdf9 0%, #f5ece0 100%);
       border: 1.5px solid var(--gold);
     }
 
     .event-badge {
       display: inline-block; font-family: 'Cinzel', Georgia, serif;
       font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase;
-      color: #210d18; background: linear-gradient(135deg, #f6e7b2 0%, #d4af37 100%);
-      padding: 4px 15px; border-radius: 50px; margin-bottom: 12px; font-weight: 700;
+      color: #ffffff; background: linear-gradient(135deg, #d7b771 0%, #b99142 100%);
+      padding: 4px 16px; border-radius: 50px; margin-bottom: 12px; font-weight: 700;
     }
 
     .event-name {
       font-family: 'Cinzel', Georgia, serif;
-      font-size: 1.45rem; color: var(--gold-light);
-      letter-spacing: 1.5px; margin-bottom: 8px;
+      font-size: 1.42rem; color: var(--text-dark);
+      letter-spacing: 1.2px; margin-bottom: 8px;
     }
 
-    .event-date { font-size: 0.95rem; font-weight: 600; color: var(--cream); margin-bottom: 4px; }
-    .event-time { font-size: 0.94rem; color: var(--rose-soft); margin-bottom: 14px; font-weight: 500; }
+    .event-date { font-size: 0.95rem; font-weight: 600; color: var(--gold-dark); margin-bottom: 4px; }
+    .event-time { font-size: 0.94rem; color: var(--sage); margin-bottom: 14px; font-weight: 500; }
 
     .sub-timings {
       display: flex; justify-content: center; flex-wrap: wrap;
@@ -568,54 +612,58 @@
     }
 
     .sub-time-pill {
-      border: 1px solid rgba(212, 175, 55, 0.48);
-      background: rgba(25, 10, 19, 0.68);
+      border: 1px solid rgba(198, 160, 82, 0.48);
+      background: #ffffff;
       border-radius: 12px; padding: 12px 22px; min-width: 210px;
+      box-shadow: 0 4px 12px rgba(110, 84, 42, 0.06);
     }
 
-    .sub-time-pill strong { display: block; font-family: 'Cinzel', Georgia, serif; color: var(--gold-light); font-size: 1rem; margin-bottom: 3px; }
-    .sub-time-pill span { display: block; font-size: 0.92rem; color: var(--cream); }
-    .sub-time-pill small { color: var(--rose-soft); font-size: 0.8rem; }
+    .sub-time-pill strong { display: block; font-family: 'Cinzel', Georgia, serif; color: var(--gold-dark); font-size: 1rem; margin-bottom: 3px; }
+    .sub-time-pill span { display: block; font-size: 0.92rem; color: var(--text-dark); }
+    .sub-time-pill small { color: var(--sage); font-size: 0.8rem; }
 
     .event-venue-label {
       font-family: 'Cinzel', Georgia, serif; font-size: 0.75rem;
-      letter-spacing: 2px; color: var(--gold); text-transform: uppercase; margin-top: 10px;
+      letter-spacing: 2px; color: var(--gold-dark); text-transform: uppercase; margin-top: 10px;
     }
 
     .event-venue { font-size: 0.9rem; color: var(--text-muted); margin-top: 4px; }
 
     .event-quote {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-style: italic; color: var(--gold-light);
-      max-width: 680px; margin: 0 auto 14px; font-size: 1.2rem;
+      font-style: italic; color: var(--sage);
+      max-width: 680px; margin: 0 auto 14px; font-size: 1.22rem;
     }
 
     .map-link {
       display: inline-block; margin-top: 16px; padding: 8px 22px;
-      border: 1px solid var(--gold); color: var(--gold-light);
+      border: 1px solid var(--gold); color: var(--gold-dark);
       text-decoration: none; font-size: 0.78rem; letter-spacing: 1.5px;
       text-transform: uppercase; border-radius: 50px;
+      font-weight: 600;
+      transition: all 0.25s ease;
     }
 
-    .map-link:hover { background: var(--gold); color: #210d18; }
+    .map-link:hover { background: var(--gold); color: #ffffff; }
 
     /* Footer */
     .footer-card {
       background: var(--card-bg);
-      border: 1px solid rgba(212, 175, 55, 0.42);
+      border: 1px solid rgba(198, 160, 82, 0.42);
       border-radius: 22px; padding: 40px 24px; text-align: center;
+      box-shadow: 0 12px 28px rgba(110, 84, 42, 0.08);
     }
 
     .firm-name {
-      font-family: 'Cinzel', Georgia, serif; font-size: 1.1rem;
-      color: var(--rose-soft); letter-spacing: 1.5px; margin-top: 8px;
+      font-family: 'Cinzel', Georgia, serif; font-size: 1.08rem;
+      color: var(--sage); letter-spacing: 1.5px; margin-top: 8px; font-weight: 600;
     }
 
     .address-footer { margin-top: 16px; font-size: 0.92rem; color: var(--text-muted); }
 
     .copyright {
       text-align: center; margin-top: 28px; font-size: 0.8rem;
-      color: rgba(231, 194, 207, 0.75); letter-spacing: 1px;
+      color: var(--sage); letter-spacing: 1px;
     }
 
     @media (max-width: 768px) {
@@ -639,7 +687,7 @@
   <!-- Falling Rose Petals Layer -->
   <div id="petals-container"></div>
 
-  <!-- OPEN-BOOK ROYAL COVER WITH JALI DESIGN -->
+  <!-- OPEN-BOOK ROYAL COVER WITH LIGHT JALI DESIGN -->
   <div id="door-overlay">
     <div class="door-panel door-left"></div>
     <div class="door-panel door-right"></div>
@@ -653,12 +701,20 @@
     </div>
   </div>
 
+  <!-- LOGO SPLASH INTRO (SHOWN FIRST AFTER CLICKING OPEN FOR 7 SECONDS) -->
+  <div id="logo-splash" onclick="hideLogoSplash()">
+    <div class="splash-logo-wrap">
+      <img class="splash-logo" src="logo-transparent.png" alt="Wedding Monogram Logo" />
+    </div>
+    <div class="splash-hint">Tap to continue</div>
+  </div>
+
   <div class="page-frame"></div>
 
   <!-- HERO SECTION -->
   <header class="hero">
     <div class="hero-arch">
-      <div class="monogram">M &amp; M</div>
+      <img class="hero-logo" src="logo-transparent.png" alt="M & M Monogram" />
       <p class="shubh-label">Shubh Vivah</p>
 
       <h1 class="couple-names">
@@ -736,7 +792,7 @@
     </div>
   </section>
 
-  <!-- EVENTS SECTION -->
+  <!-- EVENTS SECTION (BHOJAN SAMARAMBH REMOVED FROM DAY 1) -->
   <section id="events">
     <div class="container">
       <div class="section-header">
@@ -766,20 +822,6 @@
           <h3 class="event-name">Grahshanti &amp; Haldi</h3>
           <div class="event-date">Monday, 25 January 2027</div>
           <div class="event-time">Grahshanti: 9:30 AM<br />Haldi Ceremony: 11:00 AM</div>
-          <div class="event-venue-label">Venue</div>
-          <p class="event-venue">
-            <strong>Vaibhav Hall</strong><br />
-            Opposite Ghodasar BRTS Bus Stand,<br />
-            Ghodasar, Ahmedabad
-          </p>
-          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Vaibhav+Hall+Ghodasar+BRTS+Ahmedabad">Open Map</a>
-        </div>
-
-        <div class="event-card">
-          <div class="event-badge">Day 1</div>
-          <h3 class="event-name">Bhojan Samarambh</h3>
-          <div class="event-date">Monday, 25 January 2027</div>
-          <div class="event-time">12:00 PM Onwards</div>
           <div class="event-venue-label">Venue</div>
           <p class="event-venue">
             <strong>Vaibhav Hall</strong><br />
@@ -831,7 +873,7 @@
         <h2 class="section-title" style="margin-bottom: 8px;">Bhatti Family</h2>
         <div class="firm-name">Mosal Paksh: Ravrani Family</div>
 
-        <p style="margin-top: 20px; font-size: 0.94rem; color: var(--gold-light);">
+        <p style="margin-top: 20px; font-size: 0.94rem; color: var(--gold-dark); font-weight: 600;">
           A.Sau. Sadhnaben &amp; Shri Rajeshkumar Purushottambhai Bhatti
         </p>
 
@@ -848,14 +890,29 @@
   </section>
 
   <script>
-    // Open Book from Center & Auto-Start Song
+    var splashTimer = null;
+
+    function hideLogoSplash() {
+      var splash = document.getElementById("logo-splash");
+      if (splash) {
+        splash.classList.remove("active");
+      }
+      if (splashTimer) {
+        clearTimeout(splashTimer);
+        splashTimer = null;
+      }
+      document.body.classList.remove("gate-locked");
+    }
+
+    // Open Book from Center -> Show Logo First (7 Seconds) -> Auto-reveal Main Invite & Start Song
     function openInvitation() {
       var overlay = document.getElementById("door-overlay");
+      var splash = document.getElementById("logo-splash");
       if (overlay) {
         overlay.classList.add("open");
       }
-      document.body.classList.remove("gate-locked");
 
+      // Start background music on click
       var audio = document.getElementById("bg-music");
       var btn = document.getElementById("music-toggle");
       if (audio) {
@@ -869,6 +926,16 @@
           });
         }
       }
+
+      // Show transparent logo splash smoothly for 7 seconds after the door starts opening
+      setTimeout(function () {
+        if (splash) {
+          splash.classList.add("active");
+        }
+        splashTimer = setTimeout(function () {
+          hideLogoSplash();
+        }, 7000);
+      }, 700);
     }
 
     // Music Toggle Control
@@ -886,7 +953,7 @@
       }
     }
 
-    // Generate Slow Falling Rose Petals
+    // Generate Slow Falling Soft Rose Petals
     (function createPetals() {
       var container = document.getElementById("petals-container");
       if (!container) return;
